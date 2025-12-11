@@ -7,7 +7,7 @@
   <a href="https://neurips.cc/virtual/2025/loc/san-diego/poster/118719" target='_blank'>[Paper Page]</a> 
 
 </h4>
-<img src="assets/teaser.gif" width="90%">
+<img src="assets/teaser.gif" width="100%">
 </div>
 
 
@@ -40,12 +40,6 @@ To train the model on HO3D, run
 ```shell
 python train_ho3d.py
 ```
-
-
-## Acknowledgement
-This project is built on source codes from [3DGS](https://github.com/graphdeco-inria/gaussian-splatting). 
-We also use the data preprocessing script and part of the network implementations from [ARAH](https://github.com/taconite/arah-release).
-We sincerely thank these authors for their awesome work.
 
 
 ## Mesh Extraction
